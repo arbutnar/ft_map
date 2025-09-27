@@ -1,0 +1,31 @@
+ft_map
+
+Inside ft_map.h
+
+include ft_list and ft_btree
+
+Typedef struct {
+	void	*key;
+	void	*value;
+} t_map;
+
+“Open addressing, linear probing.
+Use the same hash function by ticking the hash value if a collision happened” non usiamo !
+
+Array di t_btree
+Typedef struct {
+	void	*item; —-> t_map
+	t_btree *left;
+	t_btree *right;
+} t_btree;
+
+Quando non ci sono collisioni, la ricerca è 0(n),
+nel peggiore dei casi invece si deve traversare l’albero associato all’indice con O(log n)
+
+Diverse hash functions per diverse chiavi
+
+Size della mappa dovrà essere una globale
+
+Insert
+Get
+Delete —> serve b_tree clear function (postorder traversal)
