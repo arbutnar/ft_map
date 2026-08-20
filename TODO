@@ -1,7 +1,0 @@
-- function to test whether map is empty
-- function that returns map size
-- function that returns maximum size
-- function that inserts elements
-- function that erase elements
-- function that swaps content with another map (?)
-- function that clears map
