@@ -9,7 +9,3 @@ t_pair  *map_create_pair(const void *key, const void *value) {
 
     return pair;
 }
-
-// int main() {
-//     t_pair *pair = map_create_pair("arianna", "matteo");
-// }

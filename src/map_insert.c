@@ -10,7 +10,7 @@ void    map_insert(t_btree **map, const void *key, const void *value, int (*cmp)
 // int main() {
 //     t_btree *map = NULL;
 
-//     map_insert(&map, "casa", "letto", map_cmp_pair_str);
-//     map_insert(&map, "arianna", "matteo", map_cmp_pair_str);
+//     map_insert(&map, "key2", "value2", map_cmp_pair_str);
+//     map_insert(&map, "key1", "value1", map_cmp_pair_str);
 //     map_print(map);
 // }
